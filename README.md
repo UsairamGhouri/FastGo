@@ -46,7 +46,7 @@ This project implements core data structures from scratch to demonstrate algorit
 | --- | --- | --- | --- |
 | **City Storage** | `SimpleHash` | $O(1)$ | Custom Hash Table with **Quadratic Probing** for collision resolution. |
 | **Route Storage** | `hashroutes` | $O(1)$ | specialized Hash Table for storing Edge metadata (Distance, Block Status). |
-| **Pathfinding** | `Graph` / Dijkstra | $O(E \log V)$ | Calculates optimal paths using a Binary Heap/Priority Queue. |
+| **Pathfinding** | `Graph` / `Dijkstra` | $O(E \log V)$ | Calculates optimal paths using a Binary Heap/Priority Queue. |
 | **Tracking** | `Stack` | $O(1)$ | Implements history/future navigation (Undo/Redo) for package visualization. |
 
 Installation & Setup
