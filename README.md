@@ -3,7 +3,7 @@ FastGo Logistics Management System
 
 **FastGo** is a robust logistics simulation and management platform designed to optimize package delivery across a network of cities. Built as a Data Structures and Algorithms (DSA) project, it integrates a high-performance C++ backend with a responsive web-based dashboard to solve complex routing and state management challenges.
 
-📖 Project Overview
+Project Overview
 -------------------
 
 Efficient logistics requires solving dynamic routing, state persistence, and real-time visibility. Ship Smart addresses these by implementing a custom graph engine and utilizing specific data structures to manage the flow of packages between global network administrators, local city managers, and last-mile delivery riders.
@@ -24,7 +24,7 @@ Efficient logistics requires solving dynamic routing, state persistence, and rea
 
 -   **Persistent Storage**: Utilizes **SQLite** to ensure shipment data, transaction history, and user credentials survive system restarts.
 
-🛠 Tech Stack
+Tech Stack
 -------------
 
 -   **Backend**: C++ (ISO C++17 Standard)
@@ -37,7 +37,7 @@ Efficient logistics requires solving dynamic routing, state persistence, and rea
 
 -   **Build System**: Make (MinGW/G++)
 
-⛓️‍💥 Data Structures & Algorithms
+Data Structures & Algorithms
 -------------------------------
 
 This project implements core data structures from scratch to demonstrate algorithmic efficiency:
@@ -49,7 +49,7 @@ This project implements core data structures from scratch to demonstrate algorit
 | **Pathfinding** | `Graph` / Dijkstra | $O(E \log V)$ | Calculates optimal paths using a Binary Heap/Priority Queue. |
 | **Tracking** | `Stack` | $O(1)$ | Implements history/future navigation (Undo/Redo) for package visualization. |
 
-🚀 Installation & Setup
+Installation & Setup
 -----------------------
 
 ### Prerequisites
@@ -121,12 +121,12 @@ The backend exposes a RESTful API. Below are key endpoints:
 
 -   `POST /api/toggle_block`: Block or unblock a specific route.
 
-👥 Contributors
+Contributors
 ---------------
 
 Department of Computer Science
 
-University of Engineering and Technology (UET) Lahore
+University of Engineering and Technology (UET) Lahore NC
 
 -   **[Sheharyar Ahmad](https://www.linkedin.com/in/sheharyar-ahmad-927221248/)** (2024-CS-686)
 
