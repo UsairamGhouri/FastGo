@@ -134,4 +134,4 @@ University of Engineering and Technology (UET) Lahore NC
 
 -   **[Hafiz Ali Zohaib](https://github.com/alizohaib67)** (2024-CS-674)
 
--   **[Usairam Ghouri](https://github.com/MSaad-10)** (2024-CS-672)
+-   **[Usairam Ghouri](https://github.com/UsairamGhouri)** (2024-CS-672)
