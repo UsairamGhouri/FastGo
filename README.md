@@ -135,3 +135,8 @@ University of Engineering and Technology (UET) Lahore NC
 -   **[Hafiz Ali Zohaib](https://github.com/alizohaib67)** (2024-CS-674)
 
 -   **[Usairam Ghouri](https://github.com/UsairamGhouri)** (2024-CS-672)
+
+License
+-------
+
+This project is licensed under the terms provided in the [LICENSE](./LICENSE) file.
